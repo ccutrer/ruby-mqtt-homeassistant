@@ -61,7 +61,7 @@ module MQTT
           end
         end
 
-        hass_abbreviate(ABBREVIATIONS, kwargs)
+        kwargs = hass_abbreviate(ABBREVIATIONS, kwargs)
 
         if migrate_discovery
           kwargs[:cmps].each do |object_id, component|
@@ -145,7 +145,7 @@ module MQTT
           end
         end
 
-        hass_abbreviate(ABBREVIATIONS, kwargs)
+        kwargs = hass_abbreviate(ABBREVIATIONS, kwargs)
         if @collected_hass_components
           kwargs[:p] = platform
           @collected_hass_components[object_id] = kwargs
