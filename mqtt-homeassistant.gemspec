@@ -19,6 +19,6 @@ Gem::Specification.new do |s|
 
   s.required_ruby_version = ">= 3.2"
 
-  s.add_dependency "json", "~> 2.0"
+  s.add_dependency "json", ">= 2.0", "< 4.0"
   s.add_dependency "mqtt-ccutrer", "~> 1.0", ">= 1.0.3"
 end
